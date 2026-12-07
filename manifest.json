@@ -1,0 +1,37 @@
+{
+  "slug": "bling-fiscal-ncm-cest-auditor",
+  "name": "Bling Fiscal NCM/CEST Auditor",
+  "platform": "bling",
+  "niche": "Bling Central de Extensões • Auditoria Preventiva Fiscal",
+  "pitch_summary": "Audita preventivamente NCM, CEST, CFOP e alíquotas de ICMS/ST nos pedidos de venda antes da emissão da NF-e, evitando multas e rejeições na SEFAZ.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "audit_order_tax_rules",
+    "validate_ncm_cest_registry",
+    "simulate_icms_st_calculation"
+  ],
+  "sample_payload": {
+    "pedido_id": 84920194,
+    "cnpj_emitente": "12345678000195",
+    "uf_destino": "SP",
+    "itens": [
+      {
+        "codigo_produto": "SKU-9921",
+        "ncm": "9403.60.00",
+        "cest": "28.054.00",
+        "cfop_sugerido": "5102",
+        "valor_unitario": 150.0,
+        "quantidade": 2
+      }
+    ],
+    "regime_tributario": "simples_nacional",
+    "validar_st": true
+  },
+  "scopes": [
+    "pedidos:read",
+    "produtos:read",
+    "notasfiscais:write",
+    "contabilidade:read"
+  ],
+  "payment_url": "https://buy.stripe.com/14AdRb8g91dMd4w5bZ9N50u"
+}
